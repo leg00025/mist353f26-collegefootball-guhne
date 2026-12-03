@@ -6,28 +6,28 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 3.6153563261032104,
+    "expectedWins": 6.226202879101038,
     "total": {
+      "games": 12,
+      "wins": 8,
+      "losses": 4,
+      "ties": 0
+    },
+    "conferenceGames": {
       "games": 9,
       "wins": 5,
       "losses": 4,
       "ties": 0
     },
-    "conferenceGames": {
-      "games": 7,
-      "wins": 3,
-      "losses": 4,
-      "ties": 0
-    },
     "homeGames": {
-      "games": 5,
-      "wins": 3,
+      "games": 6,
+      "wins": 4,
       "losses": 2,
       "ties": 0
     },
     "awayGames": {
-      "games": 3,
-      "wins": 1,
+      "games": 5,
+      "wins": 3,
       "losses": 2,
       "ties": 0
     },
@@ -38,8 +38,8 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
-      "wins": 5,
+      "games": 12,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
@@ -57,29 +57,29 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 3.2151254042983055,
+    "expectedWins": 4.29134876281023,
     "total": {
-      "games": 9,
-      "wins": 3,
-      "losses": 6,
+      "games": 12,
+      "wins": 4,
+      "losses": 8,
       "ties": 0
     },
     "conferenceGames": {
-      "games": 6,
-      "wins": 1,
-      "losses": 5,
+      "games": 9,
+      "wins": 2,
+      "losses": 7,
       "ties": 0
     },
     "homeGames": {
-      "games": 5,
-      "wins": 2,
-      "losses": 3,
+      "games": 7,
+      "wins": 3,
+      "losses": 4,
       "ties": 0
     },
     "awayGames": {
-      "games": 4,
+      "games": 5,
       "wins": 1,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     "neutralSiteGames": {
@@ -89,9 +89,9 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
-      "wins": 3,
-      "losses": 6,
+      "games": 12,
+      "wins": 4,
+      "losses": 8,
       "ties": 0
     },
     "postseason": {
@@ -108,28 +108,28 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 5.159645516425371,
+    "expectedWins": 7.9349061362445354,
     "total": {
+      "games": 12,
+      "wins": 8,
+      "losses": 4,
+      "ties": 0
+    },
+    "conferenceGames": {
       "games": 9,
       "wins": 5,
       "losses": 4,
       "ties": 0
     },
-    "conferenceGames": {
-      "games": 7,
-      "wins": 3,
-      "losses": 4,
-      "ties": 0
-    },
     "homeGames": {
-      "games": 5,
-      "wins": 3,
+      "games": 6,
+      "wins": 4,
       "losses": 2,
       "ties": 0
     },
     "awayGames": {
-      "games": 3,
-      "wins": 2,
+      "games": 5,
+      "wins": 4,
       "losses": 1,
       "ties": 0
     },
@@ -140,8 +140,8 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
-      "wins": 5,
+      "games": 12,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
@@ -159,28 +159,28 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 7.600433099083602,
+    "expectedWins": 10.573644409887493,
     "total": {
+      "games": 12,
+      "wins": 11,
+      "losses": 1,
+      "ties": 0
+    },
+    "conferenceGames": {
       "games": 9,
       "wins": 8,
       "losses": 1,
       "ties": 0
     },
-    "conferenceGames": {
+    "homeGames": {
       "games": 7,
       "wins": 6,
       "losses": 1,
       "ties": 0
     },
-    "homeGames": {
-      "games": 5,
-      "wins": 4,
-      "losses": 1,
-      "ties": 0
-    },
     "awayGames": {
-      "games": 3,
-      "wins": 3,
+      "games": 4,
+      "wins": 4,
       "losses": 0,
       "ties": 0
     },
@@ -191,8 +191,8 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
-      "wins": 8,
+      "games": 12,
+      "wins": 11,
       "losses": 1,
       "ties": 0
     },
@@ -210,29 +210,29 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 6.237576368264854,
+    "expectedWins": 6.763110785745084,
     "total": {
-      "games": 9,
-      "wins": 7,
-      "losses": 2,
+      "games": 12,
+      "wins": 8,
+      "losses": 4,
       "ties": 0
     },
     "conferenceGames": {
+      "games": 9,
+      "wins": 5,
+      "losses": 4,
+      "ties": 0
+    },
+    "homeGames": {
       "games": 7,
       "wins": 5,
       "losses": 2,
       "ties": 0
     },
-    "homeGames": {
-      "games": 5,
-      "wins": 4,
-      "losses": 1,
-      "ties": 0
-    },
     "awayGames": {
-      "games": 4,
+      "games": 5,
       "wins": 3,
-      "losses": 1,
+      "losses": 2,
       "ties": 0
     },
     "neutralSiteGames": {
@@ -242,9 +242,9 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
-      "wins": 7,
-      "losses": 2,
+      "games": 12,
+      "wins": 8,
+      "losses": 4,
       "ties": 0
     },
     "postseason": {
@@ -261,29 +261,29 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 6.980332012986764,
+    "expectedWins": 8.87474412820302,
     "total": {
-      "games": 9,
-      "wins": 6,
-      "losses": 3,
+      "games": 12,
+      "wins": 7,
+      "losses": 5,
       "ties": 0
     },
     "conferenceGames": {
-      "games": 6,
-      "wins": 3,
-      "losses": 3,
+      "games": 9,
+      "wins": 4,
+      "losses": 5,
       "ties": 0
     },
     "homeGames": {
-      "games": 6,
+      "games": 7,
       "wins": 5,
-      "losses": 1,
+      "losses": 2,
       "ties": 0
     },
     "awayGames": {
-      "games": 3,
-      "wins": 1,
-      "losses": 2,
+      "games": 5,
+      "wins": 2,
+      "losses": 3,
       "ties": 0
     },
     "neutralSiteGames": {
@@ -293,9 +293,9 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
-      "wins": 6,
-      "losses": 3,
+      "games": 12,
+      "wins": 7,
+      "losses": 5,
       "ties": 0
     },
     "postseason": {
@@ -312,29 +312,29 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 6.429579234216362,
+    "expectedWins": 7.677610328886658,
     "total": {
-      "games": 9,
-      "wins": 6,
-      "losses": 3,
+      "games": 12,
+      "wins": 7,
+      "losses": 5,
       "ties": 0
     },
     "conferenceGames": {
-      "games": 6,
-      "wins": 3,
-      "losses": 3,
+      "games": 9,
+      "wins": 4,
+      "losses": 5,
       "ties": 0
     },
     "homeGames": {
-      "games": 5,
-      "wins": 4,
-      "losses": 1,
+      "games": 7,
+      "wins": 5,
+      "losses": 2,
       "ties": 0
     },
     "awayGames": {
-      "games": 4,
+      "games": 5,
       "wins": 2,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "neutralSiteGames": {
@@ -344,9 +344,9 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
-      "wins": 6,
-      "losses": 3,
+      "games": 12,
+      "wins": 7,
+      "losses": 5,
       "ties": 0
     },
     "postseason": {
@@ -363,29 +363,29 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 4.912255406146869,
+    "expectedWins": 6.904723465209827,
     "total": {
-      "games": 9,
-      "wins": 6,
-      "losses": 3,
+      "games": 12,
+      "wins": 8,
+      "losses": 4,
       "ties": 0
     },
     "conferenceGames": {
-      "games": 7,
-      "wins": 4,
-      "losses": 3,
+      "games": 9,
+      "wins": 5,
+      "losses": 4,
       "ties": 0
     },
     "homeGames": {
-      "games": 5,
-      "wins": 4,
+      "games": 7,
+      "wins": 6,
       "losses": 1,
       "ties": 0
     },
     "awayGames": {
-      "games": 3,
+      "games": 4,
       "wins": 1,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "neutralSiteGames": {
@@ -395,9 +395,9 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
-      "wins": 6,
-      "losses": 3,
+      "games": 12,
+      "wins": 8,
+      "losses": 4,
       "ties": 0
     },
     "postseason": {
@@ -414,28 +414,28 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 4.841432485729456,
+    "expectedWins": 7.576560694724321,
     "total": {
-      "games": 9,
-      "wins": 5,
+      "games": 12,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
     "conferenceGames": {
-      "games": 6,
-      "wins": 3,
+      "games": 9,
+      "wins": 6,
       "losses": 3,
       "ties": 0
     },
     "homeGames": {
-      "games": 4,
-      "wins": 2,
+      "games": 6,
+      "wins": 4,
       "losses": 2,
       "ties": 0
     },
     "awayGames": {
-      "games": 4,
-      "wins": 2,
+      "games": 5,
+      "wins": 3,
       "losses": 2,
       "ties": 0
     },
@@ -446,8 +446,8 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
-      "wins": 5,
+      "games": 12,
+      "wins": 8,
       "losses": 4,
       "ties": 0
     },
@@ -465,29 +465,29 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 4.540588570060208,
+    "expectedWins": 5.020220925332978,
     "total": {
-      "games": 9,
+      "games": 12,
       "wins": 4,
-      "losses": 5,
+      "losses": 8,
       "ties": 0
     },
     "conferenceGames": {
-      "games": 6,
+      "games": 9,
       "wins": 1,
-      "losses": 5,
+      "losses": 8,
       "ties": 0
     },
     "homeGames": {
-      "games": 5,
+      "games": 7,
       "wins": 3,
-      "losses": 2,
+      "losses": 4,
       "ties": 0
     },
     "awayGames": {
-      "games": 4,
+      "games": 5,
       "wins": 1,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     "neutralSiteGames": {
@@ -497,9 +497,9 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
+      "games": 12,
       "wins": 4,
-      "losses": 5,
+      "losses": 8,
       "ties": 0
     },
     "postseason": {
@@ -516,29 +516,29 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 4.505833324976265,
+    "expectedWins": 4.606988442130387,
     "total": {
-      "games": 9,
+      "games": 12,
       "wins": 4,
-      "losses": 5,
+      "losses": 8,
       "ties": 0
     },
     "conferenceGames": {
-      "games": 6,
+      "games": 9,
       "wins": 1,
-      "losses": 5,
+      "losses": 8,
       "ties": 0
     },
     "homeGames": {
-      "games": 5,
+      "games": 7,
       "wins": 4,
-      "losses": 1,
+      "losses": 3,
       "ties": 0
     },
     "awayGames": {
-      "games": 4,
+      "games": 5,
       "wins": 0,
-      "losses": 4,
+      "losses": 5,
       "ties": 0
     },
     "neutralSiteGames": {
@@ -548,9 +548,9 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
+      "games": 12,
       "wins": 4,
-      "losses": 5,
+      "losses": 8,
       "ties": 0
     },
     "postseason": {
@@ -567,28 +567,28 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 5.827753843739629,
+    "expectedWins": 7.773312257602811,
     "total": {
+      "games": 12,
+      "wins": 10,
+      "losses": 2,
+      "ties": 0
+    },
+    "conferenceGames": {
       "games": 9,
       "wins": 7,
       "losses": 2,
       "ties": 0
     },
-    "conferenceGames": {
-      "games": 6,
-      "wins": 4,
-      "losses": 2,
-      "ties": 0
-    },
     "homeGames": {
-      "games": 6,
-      "wins": 5,
+      "games": 7,
+      "wins": 6,
       "losses": 1,
       "ties": 0
     },
     "awayGames": {
-      "games": 2,
-      "wins": 2,
+      "games": 4,
+      "wins": 4,
       "losses": 0,
       "ties": 0
     },
@@ -599,8 +599,8 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
-      "wins": 7,
+      "games": 12,
+      "wins": 10,
       "losses": 2,
       "ties": 0
     },
@@ -618,28 +618,28 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 7.308999146567658,
+    "expectedWins": 9.081785789923742,
     "total": {
-      "games": 9,
-      "wins": 7,
-      "losses": 2,
+      "games": 12,
+      "wins": 9,
+      "losses": 3,
       "ties": 0
     },
     "conferenceGames": {
+      "games": 9,
+      "wins": 6,
+      "losses": 3,
+      "ties": 0
+    },
+    "homeGames": {
       "games": 7,
       "wins": 5,
       "losses": 2,
       "ties": 0
     },
-    "homeGames": {
+    "awayGames": {
       "games": 5,
       "wins": 4,
-      "losses": 1,
-      "ties": 0
-    },
-    "awayGames": {
-      "games": 4,
-      "wins": 3,
       "losses": 1,
       "ties": 0
     },
@@ -650,9 +650,9 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
-      "wins": 7,
-      "losses": 2,
+      "games": 12,
+      "wins": 9,
+      "losses": 3,
       "ties": 0
     },
     "postseason": {
@@ -669,29 +669,29 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 3.4631916536018252,
+    "expectedWins": 4.6770467115566134,
     "total": {
-      "games": 9,
-      "wins": 4,
-      "losses": 5,
+      "games": 12,
+      "wins": 5,
+      "losses": 7,
       "ties": 0
     },
     "conferenceGames": {
-      "games": 7,
+      "games": 9,
       "wins": 2,
-      "losses": 5,
+      "losses": 7,
       "ties": 0
     },
     "homeGames": {
-      "games": 5,
-      "wins": 2,
-      "losses": 3,
+      "games": 7,
+      "wins": 3,
+      "losses": 4,
       "ties": 0
     },
     "awayGames": {
-      "games": 4,
+      "games": 5,
       "wins": 2,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "neutralSiteGames": {
@@ -701,9 +701,9 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
-      "wins": 4,
-      "losses": 5,
+      "games": 12,
+      "wins": 5,
+      "losses": 7,
       "ties": 0
     },
     "postseason": {
@@ -720,29 +720,29 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 5.336536845192313,
+    "expectedWins": 5.650051591917872,
     "total": {
-      "games": 9,
+      "games": 12,
       "wins": 6,
-      "losses": 3,
+      "losses": 6,
       "ties": 0
     },
     "conferenceGames": {
+      "games": 9,
+      "wins": 4,
+      "losses": 5,
+      "ties": 0
+    },
+    "homeGames": {
       "games": 7,
       "wins": 4,
       "losses": 3,
       "ties": 0
     },
-    "homeGames": {
-      "games": 6,
-      "wins": 4,
-      "losses": 2,
-      "ties": 0
-    },
     "awayGames": {
-      "games": 3,
+      "games": 5,
       "wins": 2,
-      "losses": 1,
+      "losses": 3,
       "ties": 0
     },
     "neutralSiteGames": {
@@ -752,9 +752,9 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
+      "games": 12,
       "wins": 6,
-      "losses": 3,
+      "losses": 6,
       "ties": 0
     },
     "postseason": {
@@ -771,28 +771,28 @@
     "classification": "fbs",
     "conference": "SEC",
     "division": "",
-    "expectedWins": 7.389880144968629,
+    "expectedWins": 10.339010076597333,
     "total": {
+      "games": 12,
+      "wins": 10,
+      "losses": 2,
+      "ties": 0
+    },
+    "conferenceGames": {
       "games": 9,
       "wins": 7,
       "losses": 2,
       "ties": 0
     },
-    "conferenceGames": {
-      "games": 6,
-      "wins": 4,
-      "losses": 2,
-      "ties": 0
-    },
     "homeGames": {
-      "games": 6,
-      "wins": 5,
+      "games": 7,
+      "wins": 6,
       "losses": 1,
       "ties": 0
     },
     "awayGames": {
-      "games": 3,
-      "wins": 2,
+      "games": 5,
+      "wins": 4,
       "losses": 1,
       "ties": 0
     },
@@ -803,8 +803,8 @@
       "ties": 0
     },
     "regularSeason": {
-      "games": 9,
-      "wins": 7,
+      "games": 12,
+      "wins": 10,
       "losses": 2,
       "ties": 0
     },

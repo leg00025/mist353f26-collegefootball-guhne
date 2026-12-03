@@ -1,6 +1,9 @@
 go
 
-create or alter procedure procGetAllTeamsInACOnference
+create or alter procedure procGetAllTeamsInA
+
+/*
+create or alter procedure procGetAllTeamsByAConference
 
 
 (
@@ -11,12 +14,33 @@ create or alter procedure procGetAllTeamsInACOnference
   select UniversityName, TeamName
   from Conference C inner join Team T 
   on C.ConferenceID = T.ConferenceID
-  --where @ConferenceName is null or ConferenceName = @ConferenceName
-  where ConferenceName = is null(@ConferenceName, ConferenceName)
-  end
   
+  where ConferenceName = IsNull (@ConferenceName, ConferenceName);
+  end;
+
+/*
+execute procGetAllTeamsByAConference @ConferenceName = 'Big 12' ;
+*/
+
+/*
+create or alter procedure procScheduleGame
+(
+  @homeTeamID int, @awayTeamID int, @gameDate date,
+  @gameTime time, @stadiumID int, @gameID int OUTPUT
+)
+as
+begin
+
+  insert into Game (HomeTeamID, AwayTeamID, GameDate, GameStartTime, StadiumID)
+  values (@homeTeamID, @awayTeamID, @gameDate, @gameTime, @stadiumID)
+
+  set @gameID = SCOPE_IDENTITY()
+end
+
+
+
+
 ;
-
-
+*/
 
 

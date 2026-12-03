@@ -1,0 +1,7 @@
+from FastAPI
+from get_all_teams_by_conference import get_all_teams_by_conference
+app = FastAPI()
+
+@app.get("/get_all_teams_by_conference")
+def get_teams_by_conference(conference: str):
+    return get_all_teams_by_conference(conference)
